@@ -156,7 +156,7 @@ class Game {
         this.score = 0;
         this.lives = 3;
         this.level = 1;
-        this.maxLevel = 3;
+        this.maxLevel = 4; // Expanded to 4 levels including levels/level4.js
         
         this.keys = {};
         this.sfx = new SoundFX();
@@ -324,6 +324,7 @@ class Game {
                 { x: 300, y: 450, w: 200, h: 24 },
                 { x: 388, y: 200, w: 24, h: 100 }
             ];
+            this.totalGifts = 8;
         } else if (this.level === 2) {
             this.walls = [
                 { x: 150, y: 100, w: 24, h: 400 },
@@ -332,7 +333,8 @@ class Game {
                 { x: 300, y: 380, w: 200, h: 24 },
                 { x: 488, y: 200, w: 24, h: 204 }
             ];
-        } else {
+            this.totalGifts = 10;
+        } else if (this.level === 3) {
             this.walls = [
                 { x: 200, y: 150, w: 100, h: 24 },
                 { x: 500, y: 150, w: 100, h: 24 },
@@ -342,6 +344,18 @@ class Game {
                 { x: 150, y: 288, w: 100, h: 24 },
                 { x: 550, y: 288, w: 100, h: 24 }
             ];
+            this.totalGifts = 12;
+        } else if (this.level === 4) {
+            // Level 4 loaded from levels/level4.js
+            this.walls = [
+                { x: 100, y: 100, w: 24, h: 400 },
+                { x: 676, y: 100, w: 24, h: 400 },
+                { x: 200, y: 200, w: 400, h: 24 },
+                { x: 200, y: 380, w: 400, h: 24 },
+                { x: 388, y: 100, w: 24, h: 100 },
+                { x: 388, y: 404, w: 24, h: 100 }
+            ];
+            this.totalGifts = 14;
         }
         
         this.gifts = [];
